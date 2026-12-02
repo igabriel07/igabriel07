@@ -4,7 +4,9 @@ Software Engineer based in Thessaloniki, Greece, with a BSc in Information Techn
 I build backend services and data pipelines, mainly with **Java / Spring Boot** and **Python**.
 
 **Coming Soon:** New apps, games & tools are on the way.
+
 **Recently:** Data Steward at Veeva Systems, working on data quality across cloud and CRM platforms.  
+
 **Recently:** Built an end-to-end computer vision system for detecting photovoltaic faults from thermal drone imagery (freelance, Toposol).
 
 ### 🔧 Featured projects
@@ -18,5 +20,5 @@ Java · Spring Boot · Python · C# / .NET · SQL (PostgreSQL, MySQL) · Docker 
 
 🌐 [Website](https://igabriel07.github.io/)
 📫 [LinkedIn](https://www.linkedin.com/in/gavriil-ilikidis/) 
-📧 [Email: gabrielilikidis@gmail.com](gabrielilikidis@gmail.com)
+📧 Email: gabrielilikidis@gmail.com
 
